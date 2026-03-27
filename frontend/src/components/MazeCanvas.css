@@ -1,0 +1,45 @@
+.maze-container {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  min-width: 400px;
+}
+
+.maze-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.maze-svg {
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  display: block;
+  background: white;
+}
+
+.maze-stats {
+  width: 100%;
+  font-size: 12px;
+  color: #666;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+.maze-stats p {
+  margin: 0;
+  padding: 4px 0;
+}
+
+.maze-stats strong {
+  color: #333;
+}

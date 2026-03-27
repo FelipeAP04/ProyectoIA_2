@@ -1,0 +1,3181 @@
+{
+  "sim_runs": 30,
+  "seed": 42,
+  "mazes": [
+    {
+      "maze_path": "examples\\maze_ejemplo.txt",
+      "height": 64,
+      "width": 64,
+      "base_results": [
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 128,
+          "explored_nodes": 665,
+          "elapsed_ms": 2.3560999979963526,
+          "branching_factor": 1.0213013481621518,
+          "distance_to_exit": 88
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 128,
+          "explored_nodes": 465,
+          "elapsed_ms": 2.1394999930635095,
+          "branching_factor": 1.0171609538202215,
+          "distance_to_exit": 88
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 128,
+          "explored_nodes": 240,
+          "elapsed_ms": 1.7076999938581139,
+          "branching_factor": 1.008898578432826,
+          "distance_to_exit": 88
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 132,
+          "explored_nodes": 402,
+          "elapsed_ms": 2.586699993116781,
+          "branching_factor": 1.0145901625325866,
+          "distance_to_exit": 88
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 128,
+          "explored_nodes": 547,
+          "elapsed_ms": 3.0620000034105033,
+          "branching_factor": 1.0190634802036906,
+          "distance_to_exit": 88
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 128,
+          "explored_nodes": 600,
+          "elapsed_ms": 6.264499999815598,
+          "branching_factor": 1.0201294089888724,
+          "distance_to_exit": 88
+        }
+      ],
+      "random_results": [
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            11,
+            38
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 2.2711000056006014,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            11,
+            38
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.3005000073462725,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            11,
+            38
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.7420999938622117,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            11,
+            38
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.7054000054486096,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            11,
+            38
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 2.74100000387989,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            11,
+            38
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 2.227899996796623,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            2,
+            13
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.4923999949824065,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            2,
+            13
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.5196999991312623,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            13
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 1.5611999988323078,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            13
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.7055000023683533,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            13
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8057999948505312,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            13
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8086000016191974,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            29,
+            23
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 21,
+          "elapsed_ms": 0.07069999992381781,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            29,
+            23
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 21,
+          "elapsed_ms": 0.07249999907799065,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            29,
+            23
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 21,
+          "elapsed_ms": 0.09770000178832561,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            29,
+            23
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 21,
+          "elapsed_ms": 0.0943000050028786,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            29,
+            23
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 21,
+          "elapsed_ms": 0.1142999972216785,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            29,
+            23
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 21,
+          "elapsed_ms": 0.112900001113303,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            26,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.07809999806340784,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            26,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.08099999104160815,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            26,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.11350000568199903,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            26,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.11639999866019934,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            26,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.12879999121651053,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            26,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.12789999891538173,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            24,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.5031999899074435,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            24,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.5289999971864745,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            24,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 1.1003999970853329,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            24,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8794000023044646,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            24,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8206000056816265,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            24,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8169000066118315,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            15,
+            0
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 143,
+          "explored_nodes": 686,
+          "elapsed_ms": 2.1569999953499064,
+          "branching_factor": 1.018248078428046,
+          "distance_to_exit": 75
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            15,
+            0
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 143,
+          "explored_nodes": 465,
+          "elapsed_ms": 1.3781000016024336,
+          "branching_factor": 1.0141767893117195,
+          "distance_to_exit": 75
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            15,
+            0
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 163,
+          "explored_nodes": 166,
+          "elapsed_ms": 0.6565000076079741,
+          "branching_factor": 1.0001484364531663,
+          "distance_to_exit": 75
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            15,
+            0
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 167,
+          "explored_nodes": 213,
+          "elapsed_ms": 0.8612999954493716,
+          "branching_factor": 1.002740691611414,
+          "distance_to_exit": 75
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            15,
+            0
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 143,
+          "explored_nodes": 609,
+          "elapsed_ms": 3.0722000083187595,
+          "branching_factor": 1.0170233815138947,
+          "distance_to_exit": 75
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            15,
+            0
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 143,
+          "explored_nodes": 644,
+          "elapsed_ms": 5.238600002485327,
+          "branching_factor": 1.0176004092776942,
+          "distance_to_exit": 75
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            10,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 61,
+          "explored_nodes": 401,
+          "elapsed_ms": 1.19270000141114,
+          "branching_factor": 1.050546654220303,
+          "distance_to_exit": 43
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            10,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 271,
+          "explored_nodes": 565,
+          "elapsed_ms": 1.7074999923352152,
+          "branching_factor": 1.004876193695989,
+          "distance_to_exit": 43
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            10,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 61,
+          "explored_nodes": 108,
+          "elapsed_ms": 0.5157999985385686,
+          "branching_factor": 1.0168795212712558,
+          "distance_to_exit": 43
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            10,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 65,
+          "explored_nodes": 140,
+          "elapsed_ms": 2.0898999937344342,
+          "branching_factor": 1.0209839565453769,
+          "distance_to_exit": 43
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            10,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 61,
+          "explored_nodes": 149,
+          "elapsed_ms": 1.181600004201755,
+          "branching_factor": 1.0257483723911984,
+          "distance_to_exit": 43
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            10,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 61,
+          "explored_nodes": 191,
+          "elapsed_ms": 0.9991999977501109,
+          "branching_factor": 1.0322661762147938,
+          "distance_to_exit": 43
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            59,
+            7
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9232000011252239,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            59,
+            7
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9693000029074028,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            59,
+            7
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.328099999227561,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            59,
+            7
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3158000074326992,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            59,
+            7
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.552600006107241,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            59,
+            7
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.622199997655116,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            9,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 62,
+          "elapsed_ms": 0.19619999511633068,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            9,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 62,
+          "elapsed_ms": 0.26950000028591603,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            9,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 62,
+          "elapsed_ms": 0.29379999614320695,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            9,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 62,
+          "elapsed_ms": 0.294700002996251,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            9,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 62,
+          "elapsed_ms": 0.755899993237108,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            9,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 62,
+          "elapsed_ms": 0.6948999944142997,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            63,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 58,
+          "explored_nodes": 255,
+          "elapsed_ms": 0.7348999934038147,
+          "branching_factor": 1.0429437165377147,
+          "distance_to_exit": 30
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            63,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 58,
+          "explored_nodes": 660,
+          "elapsed_ms": 5.046599995694123,
+          "branching_factor": 1.0666393497638458,
+          "distance_to_exit": 30
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            63,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 58,
+          "explored_nodes": 86,
+          "elapsed_ms": 1.2463000020943582,
+          "branching_factor": 1.0123220626008864,
+          "distance_to_exit": 30
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            63,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 62,
+          "explored_nodes": 133,
+          "elapsed_ms": 3.2279000006383285,
+          "branching_factor": 1.0218789620772708,
+          "distance_to_exit": 30
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            63,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 58,
+          "explored_nodes": 130,
+          "elapsed_ms": 0.6775999936508015,
+          "branching_factor": 1.0246290266451479,
+          "distance_to_exit": 30
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            63,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 58,
+          "explored_nodes": 147,
+          "elapsed_ms": 0.7382000039797276,
+          "branching_factor": 1.028107245408484,
+          "distance_to_exit": 30
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            45,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.945399995543994,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            45,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9854999952949584,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            45,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3582999963546172,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            45,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3527999981306493,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            45,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5724999975645915,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            45,
+            9
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5783999988343567,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            2,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 69,
+          "explored_nodes": 500,
+          "elapsed_ms": 4.322000007960014,
+          "branching_factor": 1.0466474851161287,
+          "distance_to_exit": 51
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            2,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 73,
+          "explored_nodes": 696,
+          "elapsed_ms": 2.6622000004863366,
+          "branching_factor": 1.0493614507264009,
+          "distance_to_exit": 51
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 69,
+          "explored_nodes": 205,
+          "elapsed_ms": 0.9225000103469938,
+          "branching_factor": 1.027331262681153,
+          "distance_to_exit": 51
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 73,
+          "explored_nodes": 216,
+          "elapsed_ms": 1.0232999920845032,
+          "branching_factor": 1.025747847295973,
+          "distance_to_exit": 51
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 69,
+          "explored_nodes": 289,
+          "elapsed_ms": 1.4953000063542277,
+          "branching_factor": 1.035004700006982,
+          "distance_to_exit": 51
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            57
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 69,
+          "explored_nodes": 313,
+          "elapsed_ms": 2.0921999966958538,
+          "branching_factor": 1.0367403772216601,
+          "distance_to_exit": 51
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            2,
+            35
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 139,
+          "explored_nodes": 325,
+          "elapsed_ms": 3.772999989450909,
+          "branching_factor": 1.0108361268923765,
+          "distance_to_exit": 53
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            2,
+            35
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 139,
+          "explored_nodes": 797,
+          "elapsed_ms": 2.533100006985478,
+          "branching_factor": 1.0206308273214404,
+          "distance_to_exit": 53
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            35
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 139,
+          "explored_nodes": 172,
+          "elapsed_ms": 0.7727000047452748,
+          "branching_factor": 1.0028696553493726,
+          "distance_to_exit": 53
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            35
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 143,
+          "explored_nodes": 217,
+          "elapsed_ms": 0.9325999999418855,
+          "branching_factor": 1.0054011152965483,
+          "distance_to_exit": 53
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            35
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 139,
+          "explored_nodes": 233,
+          "elapsed_ms": 1.1374000023351982,
+          "branching_factor": 1.0068146165348786,
+          "distance_to_exit": 53
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            35
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 139,
+          "explored_nodes": 243,
+          "elapsed_ms": 1.22969999210909,
+          "branching_factor": 1.0073381650835187,
+          "distance_to_exit": 53
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            9,
+            44
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.5964000049280003,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            9,
+            44
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.2257000053068623,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            9,
+            44
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.6971000004559755,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            9,
+            44
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.6901000053621829,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            9,
+            44
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 2.3378999903798103,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            9,
+            44
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.9450000108918175,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            23,
+            27
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 34,
+          "elapsed_ms": 0.11339999036863446,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            23,
+            27
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 34,
+          "elapsed_ms": 0.20139999105595052,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            23,
+            27
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 34,
+          "elapsed_ms": 0.21269998978823423,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            23,
+            27
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 34,
+          "elapsed_ms": 0.15220000932458788,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            23,
+            27
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 34,
+          "elapsed_ms": 0.18229999113827944,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            23,
+            27
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 34,
+          "elapsed_ms": 0.19150000298395753,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            24,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 85,
+          "explored_nodes": 230,
+          "elapsed_ms": 0.7067999977152795,
+          "branching_factor": 1.0204527589852495,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            24,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 89,
+          "explored_nodes": 129,
+          "elapsed_ms": 0.6846000032965094,
+          "branching_factor": 1.007677432629932,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            24,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 85,
+          "explored_nodes": 198,
+          "elapsed_ms": 2.191600011428818,
+          "branching_factor": 1.0176064239552005,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            24,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 85,
+          "explored_nodes": 191,
+          "elapsed_ms": 0.8936000085668638,
+          "branching_factor": 1.0169114198260347,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            24,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 85,
+          "explored_nodes": 206,
+          "elapsed_ms": 3.6186000070301816,
+          "branching_factor": 1.0183660942994828,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            24,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 85,
+          "explored_nodes": 207,
+          "elapsed_ms": 1.0817999864229932,
+          "branching_factor": 1.0184586101719169,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            54,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 20,
+          "elapsed_ms": 0.06859999848529696,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            54,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 20,
+          "elapsed_ms": 0.06880000000819564,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            54,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 20,
+          "elapsed_ms": 0.09390000195708126,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            54,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 20,
+          "elapsed_ms": 0.09119999594986439,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            54,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 20,
+          "elapsed_ms": 0.10760000441223383,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            54,
+            17
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 20,
+          "elapsed_ms": 0.10639999527484179,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            2,
+            19
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.5093999934615567,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            2,
+            19
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 1.1026999854948372,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            19
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 1.55639999138657,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            19
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.708799998392351,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            2,
+            19
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8433000039076433,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            2,
+            19
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 160,
+          "elapsed_ms": 0.8121999999275431,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            61,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9479000000283122,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            61,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9645999962231144,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            61,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.4263999910326675,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            61,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3508999982150272,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            61,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5725000121165067,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            61,
+            2
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5882000006968156,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            21,
+            24
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 27,
+          "elapsed_ms": 0.09000000136438757,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            21,
+            24
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 27,
+          "elapsed_ms": 0.31259999377653,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            21,
+            24
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 27,
+          "elapsed_ms": 0.40410000656265765,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            21,
+            24
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 27,
+          "elapsed_ms": 0.14059999375604093,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            21,
+            24
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 27,
+          "elapsed_ms": 0.15209999401122332,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            21,
+            24
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 27,
+          "elapsed_ms": 0.14340000052470714,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            59,
+            6
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9386000019731,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            59,
+            6
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 0.9562999912304804,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            59,
+            6
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3293999945744872,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            59,
+            6
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3561999949160963,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            59,
+            6
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5838999970583245,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            59,
+            6
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.615100001799874,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            44,
+            61
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 23,
+          "explored_nodes": 109,
+          "elapsed_ms": 0.32190000638365746,
+          "branching_factor": 1.1144630587476163,
+          "distance_to_exit": 15
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            44,
+            61
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 23,
+          "explored_nodes": 761,
+          "elapsed_ms": 2.352499999688007,
+          "branching_factor": 1.243306608073428,
+          "distance_to_exit": 15
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            44,
+            61
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 23,
+          "explored_nodes": 24,
+          "elapsed_ms": 0.29150000773370266,
+          "branching_factor": 1.0,
+          "distance_to_exit": 15
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            44,
+            61
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 23,
+          "explored_nodes": 68,
+          "elapsed_ms": 0.5720000044675544,
+          "branching_factor": 1.0813191325075455,
+          "distance_to_exit": 15
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            44,
+            61
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 23,
+          "explored_nodes": 45,
+          "elapsed_ms": 0.2562999870860949,
+          "branching_factor": 1.0508468160746371,
+          "distance_to_exit": 15
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            44,
+            61
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 23,
+          "explored_nodes": 53,
+          "elapsed_ms": 0.2719000040087849,
+          "branching_factor": 1.063131279092131,
+          "distance_to_exit": 15
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            23,
+            39
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.1863000108860433,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            23,
+            39
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.2161999911768362,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            23,
+            39
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 2.0057000074302778,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            23,
+            39
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 2.0339000038802624,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            23,
+            39
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.9333000091137365,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            23,
+            39
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 378,
+          "elapsed_ms": 1.9338999991305172,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            48,
+            29
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 2.5606999988667667,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            48,
+            29
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5799999964656308,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            48,
+            29
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.329899998381734,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            48,
+            29
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.573299989104271,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            48,
+            29
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.6674999933457002,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            48,
+            29
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.571100001456216,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            63,
+            52
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 63,
+          "explored_nodes": 265,
+          "elapsed_ms": 0.74970000423491,
+          "branching_factor": 1.0384574737683407,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            63,
+            52
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 63,
+          "explored_nodes": 660,
+          "elapsed_ms": 2.0678000000771135,
+          "branching_factor": 1.0594225703967384,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            63,
+            52
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 63,
+          "explored_nodes": 86,
+          "elapsed_ms": 0.37900000461377203,
+          "branching_factor": 1.0089875098087933,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            63,
+            52
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 67,
+          "explored_nodes": 133,
+          "elapsed_ms": 4.182499993476085,
+          "branching_factor": 1.018319453303012,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            63,
+            52
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 63,
+          "explored_nodes": 135,
+          "elapsed_ms": 0.6634000019403175,
+          "branching_factor": 1.0215071521209698,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            63,
+            52
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 63,
+          "explored_nodes": 153,
+          "elapsed_ms": 0.7650999905308709,
+          "branching_factor": 1.0247872395788096,
+          "distance_to_exit": 25
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            29,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 90,
+          "explored_nodes": 230,
+          "elapsed_ms": 0.6944999913685024,
+          "branching_factor": 1.0183031409182606,
+          "distance_to_exit": 20
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            29,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 94,
+          "explored_nodes": 134,
+          "elapsed_ms": 0.42579999717418104,
+          "branching_factor": 1.0069590921693923,
+          "distance_to_exit": 20
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            29,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 90,
+          "explored_nodes": 198,
+          "elapsed_ms": 0.8533000072930008,
+          "branching_factor": 1.0155905404117376,
+          "distance_to_exit": 20
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            29,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 90,
+          "explored_nodes": 191,
+          "elapsed_ms": 0.8390999864786863,
+          "branching_factor": 1.0149277233641616,
+          "distance_to_exit": 20
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            29,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 90,
+          "explored_nodes": 206,
+          "elapsed_ms": 1.0362000029999763,
+          "branching_factor": 1.016314815177183,
+          "distance_to_exit": 20
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            29,
+            53
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 90,
+          "explored_nodes": 207,
+          "elapsed_ms": 1.0605999996187165,
+          "branching_factor": 1.0164030053812398,
+          "distance_to_exit": 20
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            0,
+            26
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 102,
+          "explored_nodes": 617,
+          "elapsed_ms": 2.9215000104159117,
+          "branching_factor": 1.0289151823631721,
+          "distance_to_exit": 64
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            0,
+            26
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 102,
+          "explored_nodes": 466,
+          "elapsed_ms": 1.5835999947739765,
+          "branching_factor": 1.0249106530836967,
+          "distance_to_exit": 64
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            0,
+            26
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 102,
+          "explored_nodes": 214,
+          "elapsed_ms": 0.9772000048542395,
+          "branching_factor": 1.0129973778790449,
+          "distance_to_exit": 64
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            0,
+            26
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 106,
+          "explored_nodes": 376,
+          "elapsed_ms": 1.7631999944569543,
+          "branching_factor": 1.0203850564477208,
+          "distance_to_exit": 64
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            0,
+            26
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 102,
+          "explored_nodes": 477,
+          "elapsed_ms": 2.630699993460439,
+          "branching_factor": 1.0252482696254779,
+          "distance_to_exit": 64
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            0,
+            26
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 102,
+          "explored_nodes": 519,
+          "elapsed_ms": 2.995200004079379,
+          "branching_factor": 1.026461924570412,
+          "distance_to_exit": 64
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            16,
+            59
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 103,
+          "explored_nodes": 565,
+          "elapsed_ms": 1.7675999988568947,
+          "branching_factor": 1.0272646497398146,
+          "distance_to_exit": 39
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            16,
+            59
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 105,
+          "explored_nodes": 684,
+          "elapsed_ms": 2.0850000000791624,
+          "branching_factor": 1.0290912984734586,
+          "distance_to_exit": 39
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            16,
+            59
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 103,
+          "explored_nodes": 206,
+          "elapsed_ms": 0.9338999952888116,
+          "branching_factor": 1.0120954052727003,
+          "distance_to_exit": 39
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            16,
+            59
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 107,
+          "explored_nodes": 216,
+          "elapsed_ms": 1.0312999947927892,
+          "branching_factor": 1.0117928011552997,
+          "distance_to_exit": 39
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            16,
+            59
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 103,
+          "explored_nodes": 308,
+          "elapsed_ms": 1.568399995448999,
+          "branching_factor": 1.018417733907286,
+          "distance_to_exit": 39
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            16,
+            59
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 103,
+          "explored_nodes": 397,
+          "elapsed_ms": 2.0711999968625605,
+          "branching_factor": 1.0222033186056456,
+          "distance_to_exit": 39
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            45,
+            12
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 2.6805999950738624,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            45,
+            12
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.6455000004498288,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            45,
+            12
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3355999981286004,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            45,
+            12
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.3403000048128888,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            45,
+            12
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.5684000100009143,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            45,
+            12
+          ],
+          "goal": null,
+          "found": false,
+          "path_length": 0,
+          "explored_nodes": 306,
+          "elapsed_ms": 1.568399995448999,
+          "branching_factor": null,
+          "distance_to_exit": null
+        },
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "start": [
+            36,
+            44
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 112,
+          "explored_nodes": 230,
+          "elapsed_ms": 0.6960000027902424,
+          "branching_factor": 1.0115261312345232,
+          "distance_to_exit": 10
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "start": [
+            36,
+            44
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 116,
+          "explored_nodes": 159,
+          "elapsed_ms": 0.5028000014135614,
+          "branching_factor": 1.0050521644094563,
+          "distance_to_exit": 10
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "start": [
+            36,
+            44
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 112,
+          "explored_nodes": 198,
+          "elapsed_ms": 0.862000000779517,
+          "branching_factor": 1.009258590236899,
+          "distance_to_exit": 10
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "start": [
+            36,
+            44
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 112,
+          "explored_nodes": 191,
+          "elapsed_ms": 1.8251000001328066,
+          "branching_factor": 1.0087029015843103,
+          "distance_to_exit": 10
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "start": [
+            36,
+            44
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 112,
+          "explored_nodes": 206,
+          "elapsed_ms": 1.0872999991988763,
+          "branching_factor": 1.0098650617450562,
+          "distance_to_exit": 10
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "start": [
+            36,
+            44
+          ],
+          "goal": [
+            43,
+            47
+          ],
+          "found": true,
+          "path_length": 112,
+          "explored_nodes": 207,
+          "elapsed_ms": 1.0602999973343685,
+          "branching_factor": 1.0099388556594513,
+          "distance_to_exit": 10
+        }
+      ],
+      "simulation_aggregates": [
+        {
+          "algorithm": "BFS",
+          "heuristic": null,
+          "runs": 30,
+          "success_count": 12,
+          "avg_path_length": 87.33333333333333,
+          "avg_explored_nodes": 268.3666666666667,
+          "avg_elapsed_ms": 1.2069933325013456,
+          "avg_branching_factor": 1.0357170380792955
+        },
+        {
+          "algorithm": "DFS",
+          "heuristic": null,
+          "runs": 30,
+          "success_count": 12,
+          "avg_path_length": 106.33333333333333,
+          "avg_explored_nodes": 327.1333333333333,
+          "avg_elapsed_ms": 1.234346664568875,
+          "avg_branching_factor": 1.044342035837958
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "manhattan",
+          "runs": 30,
+          "success_count": 12,
+          "avg_path_length": 89.0,
+          "avg_explored_nodes": 183.3,
+          "avg_elapsed_ms": 0.9862866674666293,
+          "avg_branching_factor": 1.0113405654933507
+        },
+        {
+          "algorithm": "Greedy",
+          "heuristic": "euclidean",
+          "runs": 30,
+          "success_count": 12,
+          "avg_path_length": 91.66666666666667,
+          "avg_explored_nodes": 197.43333333333334,
+          "avg_elapsed_ms": 1.2047866660092648,
+          "avg_branching_factor": 1.0207592550845557
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "manhattan",
+          "runs": 30,
+          "success_count": 12,
+          "avg_path_length": 87.33333333333333,
+          "avg_explored_nodes": 221.03333333333333,
+          "avg_elapsed_ms": 1.2955099999089725,
+          "avg_branching_factor": 1.0224821700035163
+        },
+        {
+          "algorithm": "A*",
+          "heuristic": "euclidean",
+          "runs": 30,
+          "success_count": 12,
+          "avg_path_length": 87.33333333333333,
+          "avg_explored_nodes": 230.63333333333333,
+          "avg_elapsed_ms": 1.3022966658657726,
+          "avg_branching_factor": 1.0252863838554798
+        }
+      ],
+      "branching_by_distance": {
+        "BFS": {
+          "10": 1.0115261312345232,
+          "15": 1.1144630587476163,
+          "20": 1.0183031409182606,
+          "25": 1.029455116376795,
+          "30": 1.0429437165377147,
+          "39": 1.0272646497398146,
+          "43": 1.050546654220303,
+          "51": 1.0466474851161287,
+          "53": 1.0108361268923765,
+          "64": 1.0289151823631721,
+          "75": 1.018248078428046
+        },
+        "DFS": {
+          "10": 1.0050521644094563,
+          "15": 1.243306608073428,
+          "20": 1.0069590921693923,
+          "25": 1.0335500015133352,
+          "30": 1.0666393497638458,
+          "39": 1.0290912984734586,
+          "43": 1.004876193695989,
+          "51": 1.0493614507264009,
+          "53": 1.0206308273214404,
+          "64": 1.0249106530836967,
+          "75": 1.0141767893117195
+        },
+        "Greedy-Manhattan": {
+          "10": 1.009258590236899,
+          "15": 1.0,
+          "20": 1.0155905404117376,
+          "25": 1.0132969668819969,
+          "30": 1.0123220626008864,
+          "39": 1.0120954052727003,
+          "43": 1.0168795212712558,
+          "51": 1.027331262681153,
+          "53": 1.0028696553493726,
+          "64": 1.0129973778790449,
+          "75": 1.0001484364531663
+        },
+        "Greedy-Euclidean": {
+          "10": 1.0087029015843103,
+          "15": 1.0813191325075455,
+          "20": 1.0149277233641616,
+          "25": 1.0176154365645234,
+          "30": 1.0218789620772708,
+          "39": 1.0117928011552997,
+          "43": 1.0209839565453769,
+          "51": 1.025747847295973,
+          "53": 1.0054011152965483,
+          "64": 1.0203850564477208,
+          "75": 1.002740691611414
+        },
+        "A*-Manhattan": {
+          "10": 1.0098650617450562,
+          "15": 1.0508468160746371,
+          "20": 1.016314815177183,
+          "25": 1.0199366232102263,
+          "30": 1.0246290266451479,
+          "39": 1.018417733907286,
+          "43": 1.0257483723911984,
+          "51": 1.035004700006982,
+          "53": 1.0068146165348786,
+          "64": 1.0252482696254779,
+          "75": 1.0170233815138947
+        },
+        "A*-Euclidean": {
+          "10": 1.0099388556594513,
+          "15": 1.063131279092131,
+          "20": 1.0164030053812398,
+          "25": 1.0216229248753632,
+          "30": 1.028107245408484,
+          "39": 1.0222033186056456,
+          "43": 1.0322661762147938,
+          "51": 1.0367403772216601,
+          "53": 1.0073381650835187,
+          "64": 1.026461924570412,
+          "75": 1.0176004092776942
+        }
+      }
+    }
+  ]
+}

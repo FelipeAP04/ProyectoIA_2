@@ -1,0 +1,150 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.error-banner {
+  background: #FFA500;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.error-message {
+  background: #FF6B6B;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.results-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.results-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.col-left {
+  min-height: 400px;
+}
+
+.col-middle {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.charts-section {
+  width: 100%;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder {
+  background: white;
+  padding: 32px 16px;
+  border-radius: 8px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+}
+
+.welcome-message {
+  background: white;
+  border-radius: 12px;
+  padding: 48px 32px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  margin-top: 48px;
+}
+
+.welcome-message h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.welcome-message p {
+  color: #666;
+  margin-bottom: 28px;
+  font-size: 14px;
+}
+
+.format-info {
+  background: #f5f5f5;
+  border-left: 4px solid #667eea;
+  padding: 16px;
+  border-radius: 4px;
+  text-align: left;
+  display: inline-block;
+}
+
+.format-info strong {
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.format-info ul {
+  list-style: none;
+  color: #666;
+  font-size: 13px;
+}
+
+.format-info li {
+  padding: 4px 0;
+}
+
+@media (max-width: 1024px) {
+  .results-top {
+    grid-template-columns: 1fr;
+  }
+
+  .charts-section {
+    min-height: 420px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+}

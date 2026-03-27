@@ -1,0 +1,66 @@
+.chart-viewer {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chart-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 12px;
+}
+
+.chart-tab {
+  padding: 8px 14px;
+  border: none;
+  background: #f5f5f5;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.chart-tab:hover {
+  background: #e8e8e8;
+}
+
+.chart-tab.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.3);
+}
+
+.chart-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 520px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  padding: 16px;
+  overflow: auto;
+}
+
+.chart-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.chart-placeholder {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
