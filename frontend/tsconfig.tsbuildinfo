@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/algorithmselector.tsx","./src/components/chartsection.tsx","./src/components/comparisontable.tsx","./src/components/fileupload.tsx","./src/components/header.tsx","./src/components/metricsdisplay.tsx","./src/utils/chartutils.ts","./src/utils/dataparser.ts"],"version":"5.9.3"}
